@@ -112,9 +112,33 @@ export const categories = [
         title: "ZPA: Inbetriebnehmen von Speicherlösungen",
         subcategories: [
             {
-                id: "zpa-02-basis",
-                title: "Grundlagen und Konzepte",
-                description: "Themen aus dem Bereich 'Inbetriebnehmen von Speicherlösungen' (ZPA-Katalog)",
+                id: "zpa-02-1",
+                title: "Technische und organisatorische Maßnahmen",
+                description: "Maßnahmen zur physischen und softwaretechnischen Absicherung",
+                completed: false
+            },
+            {
+                id: "zpa-02-2",
+                title: "Speicherlösungen auswählen",
+                description: "NAS, SAN, iSCSI, SMB, NFS – passende Lösungen bedarfsgerecht auswählen",
+                completed: false
+            },
+            {
+                id: "zpa-02-3",
+                title: "Implementierung von Speicherlösungen",
+                description: "Installieren, konfigurieren und betriebsbereit machen",
+                completed: false
+            },
+            {
+                id: "zpa-02-4",
+                title: "Daten zusammenführen und migrieren",
+                description: "Heterogene Datenquellen zusammenführen, Migration planen",
+                completed: false
+            },
+            {
+                id: "zpa-02-5",
+                title: "Sicherung, Backup und Restore",
+                description: "Backupstrategien, Snapshots, Restore-Funktionalität sicherstellen",
                 completed: false
             }
         ]
@@ -769,36 +793,62 @@ export const flashcards = [
         reviewCount: 0,
         isMarked: false
     },
+    // Subkategorie zpa-02-1
     {
         id: "zpa-02-001",
-        category: "zpa-02-basis",
-        front: "Was ist NAS?",
-        back: "Network Attached Storage – Speicher, der im Netzwerk verfügbar ist und von mehreren Clients genutzt werden kann.",
+        category: "zpa-02-1",
+        front: "Was sind physische Sicherheitsmaßnahmen für Speicher?",
+        back: "Zutrittskontrollen, gesicherte Serverräume, Schutz vor Diebstahl und Feuer.",
         difficulty: 2,
         lastReviewed: null,
         reviewCount: 0,
         isMarked: false
     },
+// Subkategorie zpa-02-2
     {
         id: "zpa-02-002",
-        category: "zpa-02-basis",
-        front: "Was ist SAN?",
-        back: "Storage Area Network – separates Netzwerk für Speichergeräte, sehr schnelle Datenübertragung für Server.",
-        difficulty: 3,
+        category: "zpa-02-2",
+        front: "Unterschied NAS vs. SAN?",
+        back: "NAS: Datei-basiert, Netzwerkzugriff für Clients. SAN: Block-basiert, separates Hochgeschwindigkeitsnetz für Server.",
+        difficulty: 2,
         lastReviewed: null,
         reviewCount: 0,
         isMarked: false
     },
+// Subkategorie zpa-02-3
     {
         id: "zpa-02-003",
-        category: "zpa-02-basis",
-        front: "Welche Sicherheitsmaßnahmen gibt es für Speicherlösungen?",
-        back: "Physische Absicherung, softwarebasierte Rechte, Backup, Verschlüsselung, Zugriffskontrollen.",
-        difficulty: 3,
+        category: "zpa-02-3",
+        front: "Was ist bei der Implementierung von Speicherlösungen wichtig?",
+        back: "Richtige Installation, Konfiguration, Sicherheitsrichtlinien einhalten, Test auf Verfügbarkeit.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+// Subkategorie zpa-02-4
+    {
+        id: "zpa-02-004",
+        category: "zpa-02-4",
+        front: "Wie führt man Daten aus unterschiedlichen Quellen zusammen?",
+        back: "Datenformate prüfen, Kompatibilität sicherstellen, ggf. ETL-Prozesse oder Migrationstools nutzen.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+// Subkategorie zpa-02-5
+    {
+        id: "zpa-02-005",
+        category: "zpa-02-5",
+        front: "Welche Backup-Strategien gibt es?",
+        back: "Generationenprinzip, Vollbackup, inkrementelles Backup, Snapshots, Aufbewahrungsfristen beachten.",
+        difficulty: 2,
         lastReviewed: null,
         reviewCount: 0,
         isMarked: false
     }
+
 ];
 
 export const getCardsByCategory = (categoryId) => {
