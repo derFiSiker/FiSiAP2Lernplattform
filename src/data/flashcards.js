@@ -94,7 +94,19 @@ export const categories = [
         completed: false
       }
     ]
-  }
+  },
+    {
+        id: "zpa-01",
+        title: "ZPA: Betreiben von IT-Systemen",
+        subcategories: [
+            {
+                id: "zpa-01-basis",
+                title: "Grundlagen und Konzepte",
+                description: "Themen aus dem Bereich 'Betreiben von IT-Systemen' (ZPA-Katalog)",
+                completed: false
+            }
+        ]
+    }
 ];
 
 export const flashcards = [
@@ -624,7 +636,127 @@ export const flashcards = [
     lastReviewed: null,
     reviewCount: 0,
     isMarked: false
-  }
+  },
+    {
+        id: "zpa-01-001",
+        category: "zpa-01-basis",
+        front: "Schichtenmodelle z.B. OSI, TCP/IP",
+        back: "OSI: 7 Schichten von Physisch bis Anwendung. TCP/IP: 4 Schichten (Link, Internet, Transport, Anwendung). OSI hilft beim Verstehen von Netzwerkprozessen.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-002",
+        category: "zpa-01-basis",
+        front: "Netzwerkkomponenten vergleichen",
+        back: "Router: verbindet Netze; Switch: verbindet Geräte im LAN; Access Point: WLAN-Zugang; Firewall: Sicherheitskontrolle; Hub: nur Signalweiterleitung",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-003",
+        category: "zpa-01-basis",
+        front: "Netzwerktopologien benennen",
+        back: "Bus: Geräte an einer Leitung; Stern: Geräte an zentralem Switch; Ring: Geräte in geschlossener Schleife; Mesh: Redundante Pfade",
+        difficulty: 1,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-004",
+        category: "zpa-01-basis",
+        front: "Peer-to-Peer vs. Client-Server",
+        back: "P2P: alle gleichberechtigt, direkt verbunden. Client-Server: zentraler Server, Clients fragen Dienste ab.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-005",
+        category: "zpa-01-basis",
+        front: "Übertragungsprotokolle",
+        back: "TCP: zuverlässig, verbindungsorientiert. UDP: schnell, verbindungslos. HTTP/HTTPS: Web. SMTP: E-Mail. FTP: Dateiübertragung.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-006",
+        category: "zpa-01-basis",
+        front: "Standortübergreifende Kommunikation",
+        back: "VPN: verschlüsselte Verbindung. Remote Desktop: Fernzugriff. Cloud-Dienste: zentrale Datenzugriffe.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-007",
+        category: "zpa-01-basis",
+        front: "Netzwerkdienste",
+        back: "DNS: Namensauflösung. DHCP: IP-Vergabe. Proxy: Vermittler. VLAN: virtuelle Netze.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-008",
+        category: "zpa-01-basis",
+        front: "Verfügbarkeit von Diensten",
+        back: "Redundanz, Clustering, Backup-Systeme, Load Balancing erhöhen die Verfügbarkeit.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-009",
+        category: "zpa-01-basis",
+        front: "Risiken identifizieren",
+        back: "Hardware-Ausfall, Softwarefehler, Hackerangriffe, Naturkatastrophen. Maßnahmen: Backups, Monitoring, Sicherheitsrichtlinien.",
+        difficulty: 3,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-010",
+        category: "zpa-01-basis",
+        front: "Monitoringsysteme einsetzen",
+        back: "Überwacht Netzwerk, Server, Dienste. Tools: Nagios, Zabbix, PRTG. Analyse: Alerts auswerten, Trends erkennen.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-011",
+        category: "zpa-01-basis",
+        front: "Handbücher erstellen",
+        back: "Benutzerhandbuch: Bedienung für Nutzer. Systemhandbuch: Installation, Wartung, Fehlerbehebung für Admins.",
+        difficulty: 1,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-01-012",
+        category: "zpa-01-basis",
+        front: "Maßnahmen zur Sicherstellung des Betriebs",
+        back: "Regelmäßige Updates, Monitoring, Sicherheitskontrollen, Notfallpläne, Dokumentation.",
+        difficulty: 3,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    }
 ];
 
 export const getCardsByCategory = (categoryId) => {
