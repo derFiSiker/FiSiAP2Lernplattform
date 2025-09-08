@@ -106,7 +106,19 @@ export const categories = [
                 completed: false
             }
         ]
-    }
+    },
+    {
+        id: "zpa-02",
+        title: "ZPA: Inbetriebnehmen von Speicherlösungen",
+        subcategories: [
+            {
+                id: "zpa-02-basis",
+                title: "Grundlagen und Konzepte",
+                description: "Themen aus dem Bereich 'Inbetriebnehmen von Speicherlösungen' (ZPA-Katalog)",
+                completed: false
+            }
+        ]
+    },
 ];
 
 export const flashcards = [
@@ -752,6 +764,36 @@ export const flashcards = [
         category: "zpa-01-basis",
         front: "Maßnahmen zur Sicherstellung des Betriebs",
         back: "Regelmäßige Updates, Monitoring, Sicherheitskontrollen, Notfallpläne, Dokumentation.",
+        difficulty: 3,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-02-001",
+        category: "zpa-02-basis",
+        front: "Was ist NAS?",
+        back: "Network Attached Storage – Speicher, der im Netzwerk verfügbar ist und von mehreren Clients genutzt werden kann.",
+        difficulty: 2,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-02-002",
+        category: "zpa-02-basis",
+        front: "Was ist SAN?",
+        back: "Storage Area Network – separates Netzwerk für Speichergeräte, sehr schnelle Datenübertragung für Server.",
+        difficulty: 3,
+        lastReviewed: null,
+        reviewCount: 0,
+        isMarked: false
+    },
+    {
+        id: "zpa-02-003",
+        category: "zpa-02-basis",
+        front: "Welche Sicherheitsmaßnahmen gibt es für Speicherlösungen?",
+        back: "Physische Absicherung, softwarebasierte Rechte, Backup, Verschlüsselung, Zugriffskontrollen.",
         difficulty: 3,
         lastReviewed: null,
         reviewCount: 0,
