@@ -59,42 +59,6 @@ export const categories = [
       }
     ]
   },
-  {
-    id: "gebiet-03",
-    title: "Gebiet 03: Wirtschafts- und Sozialkunde",
-    subcategories: [
-      {
-        id: "03-1-berufsbildung-arbeits-tarifrecht",
-        title: "3.1 Berufsbildung sowie Arbeits- und Tarifrecht",
-        description: "Berufsbildung, Arbeits- und Tarifrecht",
-        completed: false
-      },
-      {
-        id: "03-2-aufbau-organisation-ausbildungsbetriebes",
-        title: "3.2 Aufbau und Organisation des Ausbildungsbetriebes",
-        description: "Aufbau und Organisation des Ausbildungsbetriebes",
-        completed: false
-      },
-      {
-        id: "03-3-sicherheit-gesundheitsschutz-arbeit",
-        title: "3.3 Sicherheit und Gesundheitsschutz bei der Arbeit",
-        description: "Sicherheit und Gesundheitsschutz bei der Arbeit",
-        completed: false
-      },
-      {
-        id: "03-4-umweltschutz",
-        title: "3.4 Umweltschutz",
-        description: "Umweltschutz",
-        completed: false
-      },
-      {
-        id: "03-5-vernetztes-zusammenarbeiten-digitale-medien",
-        title: "3.5 Vernetztes zusammenarbeiten unter Nutzung digitaler Medien",
-        description: "Vernetztes Zusammenarbeiten unter Nutzung digitaler Medien",
-        completed: false
-      }
-    ]
-  },
     {
         id: "zpa-01",
         title: "ZPA: Betreiben von IT-Systemen",
@@ -107,42 +71,68 @@ export const categories = [
             }
         ]
     },
+    // ----------------- ZPA-02 -----------------
     {
         id: "zpa-02",
         title: "ZPA: Inbetriebnehmen von Speicherlösungen",
         subcategories: [
-            {
-                id: "zpa-02-1",
-                title: "Technische und organisatorische Maßnahmen",
-                description: "Maßnahmen zur physischen und softwaretechnischen Absicherung",
-                completed: false
-            },
-            {
-                id: "zpa-02-2",
-                title: "Speicherlösungen auswählen",
-                description: "NAS, SAN, iSCSI, SMB, NFS – passende Lösungen bedarfsgerecht auswählen",
-                completed: false
-            },
-            {
-                id: "zpa-02-3",
-                title: "Implementierung von Speicherlösungen",
-                description: "Installieren, konfigurieren und betriebsbereit machen",
-                completed: false
-            },
-            {
-                id: "zpa-02-4",
-                title: "Daten zusammenführen und migrieren",
-                description: "Heterogene Datenquellen zusammenführen, Migration planen",
-                completed: false
-            },
-            {
-                id: "zpa-02-5",
-                title: "Sicherung, Backup und Restore",
-                description: "Backupstrategien, Snapshots, Restore-Funktionalität sicherstellen",
-                completed: false
-            }
+            { id: "zpa-02-1", title: "Technische und organisatorische Maßnahmen", description: "Maßnahmen zur physischen und softwaretechnischen Absicherung", completed: false },
+            { id: "zpa-02-2", title: "Speicherlösungen auswählen", description: "NAS, SAN, iSCSI, SMB, NFS – passende Lösungen bedarfsgerecht auswählen", completed: false },
+            { id: "zpa-02-3", title: "Implementierung von Speicherlösungen", description: "Installieren, konfigurieren und betriebsbereit machen", completed: false },
+            { id: "zpa-02-4", title: "Daten zusammenführen und migrieren", description: "Heterogene Datenquellen zusammenführen, Migration planen", completed: false },
+            { id: "zpa-02-5", title: "Sicherung, Backup und Restore", description: "Backupstrategien, Snapshots, Restore-Funktionalität sicherstellen", completed: false }
         ]
     },
+    // ----------------- ZPA-03 -----------------
+    {
+        id: "zpa-03",
+        title: "ZPA: Programmieren von Softwarelösungen",
+        subcategories: [
+            { id: "zpa-03-1", title: "Softwareanforderungen erfassen", description: "Anforderungen aufnehmen, Schnittstellen festlegen", completed: false },
+            { id: "zpa-03-2", title: "Algorithmen und Pseudocode", description: "Algorithmen in verständlichem Pseudocode darstellen", completed: false },
+            { id: "zpa-03-3", title: "Cyber-physische Systeme", description: "Sensoren, Aktoren, Bibliotheken, Zugriffsrhythmen", completed: false },
+            { id: "zpa-03-4", title: "Automatisierung und Skripte", description: "Wiederkehrende Abläufe mit Skripten automatisieren", completed: false },
+            { id: "zpa-03-5", title: "Qualitätssicherung und Tests", description: "Blackbox/Whitebox, Unit Tests, Print-Debugging, TDD", completed: false }
+        ]
+    },
+    // ----------------- ZPA-04 -----------------
+    {
+        id: "zpa-04",
+        title: "ZPA: Konzipieren und Realisieren von IT-Systemen",
+        subcategories: [
+            { id: "zpa-04-1", title: "Anforderungen an Systemkomponenten", description: "Clients, Storage, Appliance, Virtualisierung, OS, Anwendungen", completed: false },
+            { id: "zpa-04-2", title: "Anforderungen an Netzwerke", description: "Bandbreite, Latenz, Verfügbarkeit, Medium, Sicherheit", completed: false },
+            { id: "zpa-04-3", title: "Schichtenarchitektur und Sicherheitsziele", description: "2-Tier, 3-Tier, Multi-Tier, Vertraulichkeit, Authentizität, Integrität, Verfügbarkeit", completed: false },
+            { id: "zpa-04-4", title: "Infrastruktur und Technik auswählen", description: "Cloud, On-Premises, Virtualisierung, Bare-Metal", completed: false },
+            { id: "zpa-04-5", title: "Lifecycle, Versionierung, Tests", description: "Support, Updates, Versionskontrolle, Testplanung", completed: false }
+        ]
+    },
+    // ----------------- ZPA-05 -----------------
+    {
+        id: "zpa-05",
+        title: "ZPA: Installieren und Konfigurieren von Netzwerken",
+        subcategories: [
+            { id: "zpa-05-1", title: "Netzwerkprotokolle", description: "IPv4/IPv6, TCP/UDP, SSL/TLS, DNS, IMAP, SMTP, HTTPS, SSH", completed: false },
+            { id: "zpa-05-2", title: "Topologien und Übertragungswege", description: "Drahtlos, Kupfer, Glasfaser, WAN-Anbindung, Standortvernetzung", completed: false },
+            { id: "zpa-05-3", title: "Netzwerkkomponenten", description: "Router, Switches, Firewall, Accesspoints, Loadbalancer", completed: false },
+            { id: "zpa-05-4", title: "Netzwerkdienste und Administration", description: "DNS, DHCP, Proxy, VLAN/QoS, Routing, NAT/PAT", completed: false },
+            { id: "zpa-05-5", title: "Netzwerke analysieren und optimieren", description: "Funktions- und Belastungstest, Redundanz, Load-Balancing, Mesh", completed: false },
+            { id: "zpa-05-6", title: "IT-Sicherheitsmaßnahmen in Netzwerken", description: "Firewall, IDS/IPS, Verschlüsselung, VPN, Monitoring, Zutrittskontrollen", completed: false }
+        ]
+    },
+    // ----------------- ZPA-06 -----------------
+    {
+        id: "zpa-06",
+        title: "ZPA: Administrieren von IT-Systemen",
+        subcategories: [
+            { id: "zpa-06-1", title: "Richtlinien und Vorgaben", description: "Nutzerordnung, Betriebsvereinbarungen, IT-Grundschutz, Berechtigungen", completed: false },
+            { id: "zpa-06-2", title: "Lizenzmanagement", description: "Lizenzmodelle, Abos, Freeware, Open Source, Lizenzüberwachung", completed: false },
+            { id: "zpa-06-3", title: "Berechtigungskonzepte und Authentifizierung", description: "User Accounts, ACLs, Domänen, SingleSignOn, MFA, Zertifikate", completed: false },
+            { id: "zpa-06-4", title: "Updates, Sicherung und Monitoring", description: "Betriebssystem-/Software-Updates, Backupstrategien, Snapshots, Monitoring", completed: false },
+            { id: "zpa-06-5", title: "Benutzeranfragen und Support", description: "Ticket-System, 1st/2nd/3rd-Level-Support, Schulungen, FAQs, Helpdesk", completed: false }
+        ]
+    }
+
 ];
 
 export const flashcards = [
@@ -673,182 +663,36 @@ export const flashcards = [
     reviewCount: 0,
     isMarked: false
   },
-    {
-        id: "zpa-01-001",
-        category: "zpa-01-basis",
-        front: "Schichtenmodelle z.B. OSI, TCP/IP",
-        back: "OSI: 7 Schichten von Physisch bis Anwendung. TCP/IP: 4 Schichten (Link, Internet, Transport, Anwendung). OSI hilft beim Verstehen von Netzwerkprozessen.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-002",
-        category: "zpa-01-basis",
-        front: "Netzwerkkomponenten vergleichen",
-        back: "Router: verbindet Netze; Switch: verbindet Geräte im LAN; Access Point: WLAN-Zugang; Firewall: Sicherheitskontrolle; Hub: nur Signalweiterleitung",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-003",
-        category: "zpa-01-basis",
-        front: "Netzwerktopologien benennen",
-        back: "Bus: Geräte an einer Leitung; Stern: Geräte an zentralem Switch; Ring: Geräte in geschlossener Schleife; Mesh: Redundante Pfade",
-        difficulty: 1,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-004",
-        category: "zpa-01-basis",
-        front: "Peer-to-Peer vs. Client-Server",
-        back: "P2P: alle gleichberechtigt, direkt verbunden. Client-Server: zentraler Server, Clients fragen Dienste ab.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-005",
-        category: "zpa-01-basis",
-        front: "Übertragungsprotokolle",
-        back: "TCP: zuverlässig, verbindungsorientiert. UDP: schnell, verbindungslos. HTTP/HTTPS: Web. SMTP: E-Mail. FTP: Dateiübertragung.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-006",
-        category: "zpa-01-basis",
-        front: "Standortübergreifende Kommunikation",
-        back: "VPN: verschlüsselte Verbindung. Remote Desktop: Fernzugriff. Cloud-Dienste: zentrale Datenzugriffe.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-007",
-        category: "zpa-01-basis",
-        front: "Netzwerkdienste",
-        back: "DNS: Namensauflösung. DHCP: IP-Vergabe. Proxy: Vermittler. VLAN: virtuelle Netze.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-008",
-        category: "zpa-01-basis",
-        front: "Verfügbarkeit von Diensten",
-        back: "Redundanz, Clustering, Backup-Systeme, Load Balancing erhöhen die Verfügbarkeit.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-009",
-        category: "zpa-01-basis",
-        front: "Risiken identifizieren",
-        back: "Hardware-Ausfall, Softwarefehler, Hackerangriffe, Naturkatastrophen. Maßnahmen: Backups, Monitoring, Sicherheitsrichtlinien.",
-        difficulty: 3,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-010",
-        category: "zpa-01-basis",
-        front: "Monitoringsysteme einsetzen",
-        back: "Überwacht Netzwerk, Server, Dienste. Tools: Nagios, Zabbix, PRTG. Analyse: Alerts auswerten, Trends erkennen.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-011",
-        category: "zpa-01-basis",
-        front: "Handbücher erstellen",
-        back: "Benutzerhandbuch: Bedienung für Nutzer. Systemhandbuch: Installation, Wartung, Fehlerbehebung für Admins.",
-        difficulty: 1,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    {
-        id: "zpa-01-012",
-        category: "zpa-01-basis",
-        front: "Maßnahmen zur Sicherstellung des Betriebs",
-        back: "Regelmäßige Updates, Monitoring, Sicherheitskontrollen, Notfallpläne, Dokumentation.",
-        difficulty: 3,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-    // Subkategorie zpa-02-1
-    {
-        id: "zpa-02-001",
-        category: "zpa-02-1",
-        front: "Was sind physische Sicherheitsmaßnahmen für Speicher?",
-        back: "Zutrittskontrollen, gesicherte Serverräume, Schutz vor Diebstahl und Feuer.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-// Subkategorie zpa-02-2
-    {
-        id: "zpa-02-002",
-        category: "zpa-02-2",
-        front: "Unterschied NAS vs. SAN?",
-        back: "NAS: Datei-basiert, Netzwerkzugriff für Clients. SAN: Block-basiert, separates Hochgeschwindigkeitsnetz für Server.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-// Subkategorie zpa-02-3
-    {
-        id: "zpa-02-003",
-        category: "zpa-02-3",
-        front: "Was ist bei der Implementierung von Speicherlösungen wichtig?",
-        back: "Richtige Installation, Konfiguration, Sicherheitsrichtlinien einhalten, Test auf Verfügbarkeit.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-// Subkategorie zpa-02-4
-    {
-        id: "zpa-02-004",
-        category: "zpa-02-4",
-        front: "Wie führt man Daten aus unterschiedlichen Quellen zusammen?",
-        back: "Datenformate prüfen, Kompatibilität sicherstellen, ggf. ETL-Prozesse oder Migrationstools nutzen.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    },
-// Subkategorie zpa-02-5
-    {
-        id: "zpa-02-005",
-        category: "zpa-02-5",
-        front: "Welche Backup-Strategien gibt es?",
-        back: "Generationenprinzip, Vollbackup, inkrementelles Backup, Snapshots, Aufbewahrungsfristen beachten.",
-        difficulty: 2,
-        lastReviewed: null,
-        reviewCount: 0,
-        isMarked: false
-    }
+    { id: "zpa-01-004", category: "zpa-01-basis", front: "Peer-to-Peer vs. Client-Server", back: "P2P: alle gleichberechtigt, direkt verbunden. Client-Server: zentraler Server, Clients fragen Dienste ab.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
 
+    // ----------------- ZPA-02 Karten -----------------
+    { id: "zpa-02-001", category: "zpa-02-1", front: "Physische Sicherheitsmaßnahmen für Speicher?", back: "Zutrittskontrollen, gesicherte Serverräume, Schutz vor Diebstahl und Feuer.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-02-002", category: "zpa-02-2", front: "Unterschied NAS vs. SAN?", back: "NAS: Datei-basiert, Netzwerkzugriff für Clients. SAN: Block-basiert, separates Hochgeschwindigkeitsnetz für Server.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-02-003", category: "zpa-02-3", front: "Implementierung von Speicherlösungen wichtig?", back: "Richtige Installation, Konfiguration, Sicherheitsrichtlinien einhalten, Test auf Verfügbarkeit.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-02-004", category: "zpa-02-4", front: "Daten aus unterschiedlichen Quellen zusammenführen?", back: "Datenformate prüfen, Kompatibilität sicherstellen, ggf. ETL-Prozesse oder Migrationstools nutzen.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-02-005", category: "zpa-02-5", front: "Backup-Strategien?", back: "Generationenprinzip, Vollbackup, inkrementelles Backup, Snapshots, Aufbewahrungsfristen beachten.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+
+    // ----------------- ZPA-03 Karten -----------------
+    { id: "zpa-03-001", category: "zpa-03-1", front: "Softwareanforderungen erfassen", back: "Anforderungen sammeln, Schnittstellen definieren, Ziele dokumentieren.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-03-002", category: "zpa-03-2", front: "Pseudocode nutzen", back: "Algorithmen verständlich darstellen, Syntaxfehler im Prüfungskontext erlaubt.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-03-003", category: "zpa-03-3", front: "CPS-Software", back: "Sensoren/Aktoren auswählen, Bibliotheken nutzen, Abfragerhythmus planen.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-03-004", category: "zpa-03-4", front: "Automatisierung mit Skripten", back: "Shell- oder Skriptprogrammierung, wiederkehrende Aufgaben automatisieren.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-03-005", category: "zpa-03-5", front: "Qualitätssicherung und Tests", back: "Blackbox-/Whitebox-Tests, Unit-Tests, TDD, Print-Debugging.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+
+    // ----------------- ZPA-04 Karten -----------------
+    { id: "zpa-04-001", category: "zpa-04-1", front: "Systemkomponenten", back: "Clients, Storage, Appliance, Virtualisierung, Betriebssysteme, Anwendungen.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-04-002", category: "zpa-04-2", front: "Netzwerkanforderungen", back: "Bandbreite, Latenz, Verfügbarkeit, Übertragungsmedium, Sicherheit.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-04-003", category: "zpa-04-3", front: "Schichtenarchitektur & Sicherheitsziele", back: "2-/3-/Multi-Tier, Vertraulichkeit, Authentizität, Integrität, Verfügbarkeit.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+
+    // ----------------- ZPA-05 Karten -----------------
+    { id: "zpa-05-001", category: "zpa-05-1", front: "Netzwerkprotokolle", back: "IPv4/IPv6, TCP/UDP, SSL/TLS, DNS, IMAP, SMTP, HTTPS, SSH.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-05-002", category: "zpa-05-2", front: "Topologien", back: "Drahtlos, Kupfer, Glasfaser, WAN, Standortvernetzung.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-05-003", category: "zpa-05-3", front: "Netzwerkkomponenten", back: "Router, Switches, Firewall, Accesspoints, Loadbalancer.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+
+    // ----------------- ZPA-06 Karten -----------------
+    { id: "zpa-06-001", category: "zpa-06-1", front: "Richtlinien und Vorgaben", back: "Nutzerordnung, Betriebsvereinbarungen, IT-Grundschutz, Berechtigungen.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-06-002", category: "zpa-06-2", front: "Lizenzmanagement", back: "Abos, Kaufmodell, Freeware, Open Source, Lizenzüberwachung, Monitoring.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false },
+    { id: "zpa-06-003", category: "zpa-06-3", front: "Berechtigung & Authentifizierung", back: "User Accounts, ACLs, Domänen, SSO, MFA, Zertifikate.", difficulty: 2, lastReviewed: null, reviewCount: 0, isMarked: false }
 ];
 
 export const getCardsByCategory = (categoryId) => {
